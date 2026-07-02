@@ -1,0 +1,18 @@
+# Core packages used by the experiment scripts.
+matplotlib==3.9.2
+numpy==1.26.3
+openpyxl==3.1.5
+pandas==2.3.1
+scikit-learn==1.6.1
+
+# Install PyTorch and PyTorch Geometric wheels that match your CUDA/CPU setup.
+# The original WSL environment used:
+#   torch==2.8.0+cu126
+#   torch-geometric==2.6.1
+#   pyg-lib==0.4.0+pt28cu126
+#   torch-cluster==1.6.3+pt28cu126
+#   torch-scatter==2.1.2+pt28cu126
+#   torch-sparse==0.6.18+pt28cu126
+#   torch-spline-conv==1.2.2+pt28cu126
+torch==2.8.0
+torch-geometric==2.6.1
