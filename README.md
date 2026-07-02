@@ -136,7 +136,3 @@ Outputs are separated by experiment type, model, and feature combination, for ex
 - `results/semi_cold_start/hgt/rdkit_probert/`
 - `results/ablation/heterosage/rdkit_esm/`
 - `results/ablation/hgt/maccs_esm/`
-
-## Data Availability
-
-The data files are not included in this GitHub repository. They are distributed through the associated Zenodo record under restricted access. Users should download the files from Zenodo and place them in `data/` before running the experiment scripts.
