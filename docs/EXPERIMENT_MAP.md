@@ -30,6 +30,7 @@ Outputs are written under `results/semi_cold_start/<model>/<ingredient_features>
 
 HeteroSAGE:
 
+- `experiments/semi_cold_start/heterosage/00_convergence_probe.py`: 1000-epoch training/validation loss probe for the grouped semi-cold-start split.
 - `experiments/semi_cold_start/heterosage/01_grouped_hyperparameter_search.py`: grouped validation hyperparameter search.
 - `experiments/semi_cold_start/heterosage/02_epoch_grid_search.py`: epoch grid search.
 - `experiments/semi_cold_start/heterosage/03_final_grouped_test.py`: final grouped test.
@@ -38,6 +39,7 @@ HeteroSAGE:
 
 HGT:
 
+- `experiments/semi_cold_start/hgt/00_convergence_probe.py`: 1000-epoch training/validation loss probe for the grouped semi-cold-start split.
 - `experiments/semi_cold_start/hgt/01_grouped_hyperparameter_search.py`: grouped validation hyperparameter search.
 - `experiments/semi_cold_start/hgt/02_epoch_grid_search.py`: epoch grid search.
 - `experiments/semi_cold_start/hgt/03_final_grouped_test.py`: final grouped test.

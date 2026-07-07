@@ -30,6 +30,7 @@ Random-split outputs are written under model-specific directories:
 ## Semi-Cold Start: HeteroSAGE
 
 ```bash
+python experiments/semi_cold_start/heterosage/00_convergence_probe.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --val_size 0.05 --random_state 66
 python experiments/semi_cold_start/heterosage/01_grouped_hyperparameter_search.py --ingredient_feats rdkit --target_feats probert --test_size 0.05
 python experiments/semi_cold_start/heterosage/02_epoch_grid_search.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --split_random_state 66 --cv_random_state 66
 python experiments/semi_cold_start/heterosage/03_final_grouped_test.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --random_state 66 --save_plot
@@ -44,6 +45,7 @@ python experiments/semi_cold_start/heterosage/run_final_tests_all_features.py
 ## Semi-Cold Start: HGT
 
 ```bash
+python experiments/semi_cold_start/hgt/00_convergence_probe.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --val_size 0.05 --random_state 66
 python experiments/semi_cold_start/hgt/01_grouped_hyperparameter_search.py --ingredient_feats rdkit --target_feats probert --test_size 0.05
 python experiments/semi_cold_start/hgt/02_epoch_grid_search.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --split_random_state 66 --cv_random_state 66
 python experiments/semi_cold_start/hgt/03_final_grouped_test.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --random_state 66 --save_plot
@@ -60,6 +62,9 @@ Semi-cold-start outputs are written under model-specific directories:
 and `results/semi_cold_start/hgt/<ingredient_features>_<target_features>/`.
 Repeated final-test outputs are copied to each combination's `repeated_tests/`
 subdirectory.
+The `00_convergence_probe.py` scripts run a 1000-epoch training/validation loss
+probe and write `long_trial_losses.csv` and `loss_plot.png` under each
+combination's `convergence_probe/` subdirectory.
 
 ## Baseline: One-Hot GNN Random Split
 

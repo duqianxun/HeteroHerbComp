@@ -101,6 +101,7 @@ python experiments/random_split/hgt/04_final_test.py --ingredient_feats rdkit --
 Semi-cold-start HeteroSAGE:
 
 ```bash
+python experiments/semi_cold_start/heterosage/00_convergence_probe.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --val_size 0.05 --random_state 66
 python experiments/semi_cold_start/heterosage/01_grouped_hyperparameter_search.py --ingredient_feats rdkit --target_feats probert --test_size 0.05
 python experiments/semi_cold_start/heterosage/02_epoch_grid_search.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --split_random_state 66 --cv_random_state 66
 python experiments/semi_cold_start/heterosage/03_final_grouped_test.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --random_state 66 --train_seed 1 --save_plot
@@ -109,6 +110,7 @@ python experiments/semi_cold_start/heterosage/03_final_grouped_test.py --ingredi
 Semi-cold-start HGT:
 
 ```bash
+python experiments/semi_cold_start/hgt/00_convergence_probe.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --val_size 0.05 --random_state 66
 python experiments/semi_cold_start/hgt/01_grouped_hyperparameter_search.py --ingredient_feats rdkit --target_feats probert --test_size 0.05
 python experiments/semi_cold_start/hgt/02_epoch_grid_search.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --split_random_state 66 --cv_random_state 66
 python experiments/semi_cold_start/hgt/03_final_grouped_test.py --ingredient_feats rdkit --target_feats probert --test_size 0.05 --random_state 66 --train_seed 1 --save_plot
